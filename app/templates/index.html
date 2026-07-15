@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Retail Sales Forecasting</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Retail Sales Forecasting</h1>
+
+<form action="/predict" method="POST">
+
+<h2>Product Information</h2>
+
+<label>Platform</label>
+<select name="Platform">
+<option>Amazon</option>
+<option>Flipkart</option>
+<option>Myntra</option>
+<option>Ajio</option>
+</select>
+
+<label>Product Category</label>
+<input type="text" name="Product_Category">
+
+<label>Payment Method</label>
+<select name="Payment_Method">
+<option>UPI</option>
+<option>Card</option>
+<option>Cash</option>
+</select>
+
+<label>Price</label>
+<input type="number" step="0.01" name="Price">
+
+<label>Discount Percent</label>
+<input type="number" step="0.01" name="Discount_Percent">
+
+<label>Rating</label>
+<input type="number" step="0.1" name="Rating">
+
+<label>Review Count</label>
+<input type="number" name="Review_Count">
+
+<label>Delivery Days</label>
+<input type="number" name="Delivery_Days">
+
+<label>Sale Event (0/1)</label>
+<input type="number" name="Is_Sale_Event">
+
+<label>Year</label>
+<input type="number" name="Year">
+
+<label>Month</label>
+<input type="number" name="Month">
+
+<label>Day</label>
+<input type="number" name="Day">
+
+<label>Day Of Week</label>
+<input type="number" name="DayOfWeek">
+
+<label>Quarter</label>
+<input type="number" name="Quarter">
+
+<label>High Discount (0/1)</label>
+<input type="number" name="High_Discount">
+
+<label>Price After Discount</label>
+<input type="number" step="0.01" name="Price_After_Discount">
+
+<label>Category Avg Rating</label>
+<input type="number" step="0.1" name="Category_Avg_Rating">
+
+<label>Platform Avg Price</label>
+<input type="number" step="0.01" name="Platform_Avg_Price">
+
+<button type="submit">
+
+Predict Sales
+
+</button>
+
+</form>
+
+{% if prediction %}
+
+<div class="result">
+
+Predicted Units Sold
+
+<h2>{{ prediction }}</h2>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</body>
+
+</html>
