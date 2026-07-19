@@ -1,5 +1,4 @@
- 🛒 Retail Sales Forecasting & Business Analytics System
-
+ 🛒 Retail Sales Forecasting 
 📌 Project Overview
 
 This project is an end-to-end Machine Learning and Business Intelligence solution for retail sales forecasting. It predicts future sales using historical retail data and provides interactive Power BI dashboards for business insights.
